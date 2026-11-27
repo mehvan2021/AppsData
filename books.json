@@ -1,0 +1,2326 @@
+{
+  "schema": 1,
+  "kind": "books",
+  "items": [
+    {
+      "PdfPic": "128.jpg",
+      "TitleOfPdf": "٢٤٠ فەرموودێن گولزاری ژ صەحیحا موسلم و بوخاری ",
+      "PDFfile": "128.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "128",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "202.jpg",
+      "TitleOfPdf": "دوڤەیا سەرمور - الرحیق المختوم",
+      "PDFfile": "202.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+هەمی",
+      "id": "202",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "135.jpg",
+      "TitleOfPdf": "پەرتووکا تەوحیدێ ملا حسین کواشی",
+      "PDFfile": "135.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "135",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "119.png",
+      "TitleOfPdf": "ژن ل بەر سیبەرا ئیسلامێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "119.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "119",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "127.jpg",
+      "TitleOfPdf": "دوعا کاکلکا عیبادەتی",
+      "PDFfile": "127.pdf",
+      "catagory_type": "زکر، دوعا+هەمی",
+      "id": "127",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "129.jpg",
+      "TitleOfPdf": "ئەو زاروکێ ژ نوی ژ دایکبوی ٢",
+      "PDFfile": "129.pdf",
+      "catagory_type": "بۆ زاروکان+فقهــ+هەمی",
+      "id": "129",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "287.jpg",
+      "TitleOfPdf": "باشترین پێشەوا - ١",
+      "PDFfile": "287.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "287",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "288.jpg",
+      "TitleOfPdf": "باشترین پێشەوا - ٢",
+      "PDFfile": "288.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "288",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "289.jpg",
+      "TitleOfPdf": "باشترین پێشەوا - ٣",
+      "PDFfile": "289.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "289",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "162.jpg",
+      "TitleOfPdf": "بەرتوكا روناهی",
+      "PDFfile": "162.pdf",
+      "catagory_type": "دگەل قورئانێ+جوراوجور+هەمی",
+      "id": "162",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "268.jpg",
+      "TitleOfPdf": "چل خەلەتیێن نڤێژ و دەستنڤێژێ",
+      "PDFfile": "268.pdf",
+      "catagory_type": "هەمی+فەرموودە+فقهــ+نڤێژ",
+      "id": "268",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "237.jpg",
+      "TitleOfPdf": "من موحەممەد ﷺ ب دەست خوڤە ئینا و من عیسا عليه السلام ژیک ژ دەست نەدا",
+      "PDFfile": "237.pdf",
+      "catagory_type": "هەمی+عەقیدە+سەرهاتی، چیڕوک+جوراوجور",
+      "id": "237",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "130.jpg",
+      "TitleOfPdf": "فقهێ نڤێژێ ملا حسین کواشی",
+      "PDFfile": "130.pdf",
+      "catagory_type": "نڤێژ+فقهــ+هەمی",
+      "id": "130",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "99.jpg",
+      "TitleOfPdf": "سەرهاتیێن پێغەمبەر و مللەتێن بورین  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "99.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "99",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "66.jpg",
+      "TitleOfPdf": "ژیاننامەیا پێغەمبەرێ خودێ ﷺ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "66.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+هەمی",
+      "id": "66",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "134.jpg",
+      "TitleOfPdf": "بێ‌ ئیفلەحیا گونەهێ‌ وكارتێكرنا وێ‌ ل سەر ژیانا مللەتان تەحسین ئیبڕاهیم دوسکی ",
+      "PDFfile": "134.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+ڕەوشت+هەمی",
+      "id": "134",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "132.PNG",
+      "TitleOfPdf": "چل كارێن چاک بو چونا بهەشتێ",
+      "PDFfile": "132.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "132",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "155.jpg",
+      "TitleOfPdf": "٩٩ باشناڤێن خودێ ب سێ زمانان",
+      "PDFfile": "155.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "155",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "136.PNG",
+      "TitleOfPdf": "چاڤا ل کەسێ نەدە",
+      "PDFfile": "136.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "136",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "78.jpg",
+      "TitleOfPdf": "ل بەر سیبەرا خودێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "78.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "78",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "161.jpg",
+      "TitleOfPdf": "رویدانێن قیامه‌تێ دجال",
+      "PDFfile": "161.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "161",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "292.jpg",
+      "TitleOfPdf": "بیروباوەرێن خو وەرگرە ژ قورئان و سوننەتێ",
+      "PDFfile": "292.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "292",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "31.jpg",
+      "TitleOfPdf": "شروڤەکرنا پەرتووکا فتح القریب  مەلا محمد کوڤلی",
+      "PDFfile": "31.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "31",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "290.jpg",
+      "TitleOfPdf": "دەرد و دەرمان  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "290.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "290",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "137.jpg",
+      "TitleOfPdf": "چەند دوعایەک بو زاروکێ موسلمان",
+      "PDFfile": "137.pdf",
+      "catagory_type": "بۆ زاروکان+زکر، دوعا+هەمی",
+      "id": "137",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "213.jpg",
+      "TitleOfPdf": "چەوا دێ مفای ژ قورئانێ وەرگرین",
+      "PDFfile": "213.pdf",
+      "catagory_type": "دگەل قورئانێ+جوراوجور+هەمی",
+      "id": "213",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "138.jpg",
+      "TitleOfPdf": "ئەڤە بومه نه گوت بەری ب بینە هەڤژین",
+      "PDFfile": "138.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "138",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "79.jpg",
+      "TitleOfPdf": "چاوا خۆ پەروەردە بکەین  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "79.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "79",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "59.jpg",
+      "TitleOfPdf": "دگەل مروڤێن خودێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "59.pdf",
+      "catagory_type": "ڕەوشت+سەرهاتی، چیڕوک+هەمی",
+      "id": "59",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "107.jpg",
+      "TitleOfPdf": "دا تە بهایێ خۆ ل نک خودێ هەبیت   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "107.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "107",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "139.jpg",
+      "TitleOfPdf": "مێرگا کێرهاتی و راستکاران ئیسماعیل سگێری رياض الصالحين",
+      "PDFfile": "139.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "139",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "133.jpg",
+      "TitleOfPdf": "بناخەیێت ئیسلامێ ملا حسین کواشی",
+      "PDFfile": "133.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "133",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "148.jpg",
+      "TitleOfPdf": "ژن ئینان ملا حسین کواشی",
+      "PDFfile": "148.pdf",
+      "catagory_type": "خێزان و ئافرەت+فقهــ+هەمی",
+      "id": "148",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "205.PNG",
+      "TitleOfPdf": "ئیلحاد - شروڤەکرنەکا ئاقلانە و زانستییە ب شێوازێ دانوستاندنێ",
+      "PDFfile": "205.pdf",
+      "catagory_type": "بەرسڤا گومانا+هەمی",
+      "id": "205",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "209.PNG",
+      "TitleOfPdf": "هه‌لوه‌شاندنا گۆمانبازییان ل دۆر قورئان و سوننه‌تێ",
+      "PDFfile": "209.pdf",
+      "catagory_type": "بەرسڤا گومانا+دگەل قورئانێ+هەمی",
+      "id": "209",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "210.PNG",
+      "TitleOfPdf": "خواندنەکا رەخنەیی بو سەفسەتێ (كتاب السفسطة)",
+      "PDFfile": "210.pdf",
+      "catagory_type": "بەرسڤا گومانا+جوراوجور+هەمی",
+      "id": "210",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "204.PNG",
+      "TitleOfPdf": "گولستانەک ژ ژیانا سەحابان",
+      "PDFfile": "204.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "204",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "241.jpg",
+      "TitleOfPdf": "عیلاجا شەرعی بو وەسواسا قەهری",
+      "PDFfile": "241.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "241",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "244.jpg",
+      "TitleOfPdf": "نەدا گازندا بۆ عائیشایێ دکەت",
+      "PDFfile": "244.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "244",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "257.jpg",
+      "TitleOfPdf": "الالف سنه كوردي",
+      "PDFfile": "257.pdf",
+      "catagory_type": "هەمی+زکر، دوعا+جوراوجور",
+      "id": "257",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "220.jpg",
+      "TitleOfPdf": "قورئانێ ژبەر بكە هەروەکی فاتیحێ ژ بەر دکەی",
+      "PDFfile": "220.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "220",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "218.jpg",
+      "TitleOfPdf": "رەهوان دەرگەھەك بو خاندنەكا جوان",
+      "PDFfile": "218.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "218",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "140.jpg",
+      "TitleOfPdf": "كەنی و گریێ پێغەمبەری ﷺ وصەحابیان خودێ ژ وان رازیبت  ملا حسین کواشی",
+      "PDFfile": "140.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+سەرهاتی، چیڕوک+هەمی",
+      "id": "140",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "141.jpg",
+      "TitleOfPdf": "ئەرێ قورئان و زانستێ سەردەم دگەل ئێک دگونجن؟ زاکر نایک",
+      "PDFfile": "141.pdf",
+      "catagory_type": "بەرسڤا گومانا+جوراوجور+هەمی",
+      "id": "141",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "143.jpg",
+      "TitleOfPdf": "سجود السهو نامەيەك د سوجدێن شاشيێدا",
+      "PDFfile": "143.pdf",
+      "catagory_type": "نڤێژ+فقهــ+هەمی",
+      "id": "143",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "283.jpg",
+      "TitleOfPdf": "ئەز زاروکێ موسڵمانم",
+      "PDFfile": "283.pdf",
+      "catagory_type": "بۆ زاروکان+جوراوجور+هەمی",
+      "id": "283",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "199.PNG",
+      "TitleOfPdf": "كورتييا ئەحكامێن جەنازەی و بيدعێن وێ",
+      "PDFfile": "199.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+فقهــ+جوراوجور+هەمی",
+      "id": "199",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "35.jpg",
+      "TitleOfPdf": "گیانەوەر (یێن خوارنا وان دروست و نەدروست)",
+      "PDFfile": "35.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "35",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "145.jpg",
+      "TitleOfPdf": "دانوستاندن ل كەل هەفالێ من یێ بێ باوەر",
+      "PDFfile": "145.pdf",
+      "catagory_type": "بەرسڤا گومانا+هەمی",
+      "id": "145",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "149.jpg",
+      "TitleOfPdf": "خوشیا دلا چل فەرموودە ژ ژێبەرێن گونەهان",
+      "PDFfile": "149.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "149",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "150.jpg",
+      "TitleOfPdf": "پێغەمبەری ﷺ چەوا نڤێژ دكر",
+      "PDFfile": "150.pdf",
+      "catagory_type": "نڤێژ+هەمی",
+      "id": "150",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "2.jpg",
+      "TitleOfPdf": "باوەری یا خودانێت سوننەت و جەماعەتێ  ابن عثیمین ملا جلیل صادق باخورنیفی",
+      "PDFfile": "2.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "2",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "1.jpg",
+      "TitleOfPdf": "تیڕوژکێت ئیسلامێ لسەر تاڕیاتیێت ئیلحادێ",
+      "PDFfile": "1.pdf",
+      "catagory_type": "بەرسڤا گومانا+هەمی",
+      "id": "1",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "285.jpg",
+      "TitleOfPdf": "وه‌سیه‌تێن لوقمانی بۆ كوڕێ وی",
+      "PDFfile": "285.pdf",
+      "catagory_type": "بۆ زاروکان+ڕەوشت+جوراوجور+هەمی",
+      "id": "285",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "151.jpg",
+      "TitleOfPdf": "جەند حەديسەك بو زاروكا",
+      "PDFfile": "151.pdf",
+      "catagory_type": "فەرموودە+بۆ زاروکان+هەمی",
+      "id": "151",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "152.jpg",
+      "TitleOfPdf": "وانێن گرنگ بو ئوممەتێ ب گشتی كتاب الدروس المهمة باللغة الكردية",
+      "PDFfile": "152.pdf",
+      "catagory_type": "جوراوجور+عەقیدە+هەمی",
+      "id": "152",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "276.jpg",
+      "TitleOfPdf": "سەرپێچییێن سەنتەرێن جوانکاریێ",
+      "PDFfile": "276.pdf",
+      "catagory_type": "جوراوجور+گونەهـ ، بیدعە+خێزان و ئافرەت+هەمی",
+      "id": "276",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "153.jpg",
+      "TitleOfPdf": "رێدارا پشتەڤان بو تەجويدا رەوان",
+      "PDFfile": "153.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "153",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "154.jpg",
+      "TitleOfPdf": "بنیات",
+      "PDFfile": "154.pdf",
+      "catagory_type": "بۆ زاروکان+عەقیدە+فقهــ+هەمی",
+      "id": "154",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "156.jpg",
+      "TitleOfPdf": "٢٠٠ فەرموودێن پێغەمبەری ﷺ",
+      "PDFfile": "156.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "156",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "159.jpg",
+      "TitleOfPdf": "عمدة الاحكام",
+      "PDFfile": "159.pdf",
+      "catagory_type": "فەرموودە+فقهــ+هەمی",
+      "id": "159",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "284.jpg",
+      "TitleOfPdf": "باشناڤێن خودایێ مەزن بو زاروکان",
+      "PDFfile": "284.pdf",
+      "catagory_type": "بۆ زاروکان+عەقیدە+هەمی",
+      "id": "284",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "147.jpg",
+      "TitleOfPdf": "حه‌فت ده‌رگەهێن رەوشەنبیری یا سێكسی",
+      "PDFfile": "147.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "147",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "163.jpg",
+      "TitleOfPdf": "دێ چەوا بەرامبەر شەھوەتێ راوستى",
+      "PDFfile": "163.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+گونەهـ ، بیدعە+هەمی",
+      "id": "163",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "164.jpg",
+      "TitleOfPdf": "ئادابێن بيـك و زاڤا",
+      "PDFfile": "164.pdf",
+      "catagory_type": "خێزان و ئافرەت+فقهــ+هەمی",
+      "id": "164",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "165.jpg",
+      "TitleOfPdf": "مەرجێن دانا قوربانی",
+      "PDFfile": "165.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "165",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "146.jpg",
+      "TitleOfPdf": "١٢٥ چرا ژ دەف خوشتڤیێ دلا",
+      "PDFfile": "146.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "146",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "157.jpg",
+      "TitleOfPdf": "چل حەدیسێن بوخاری دەربارەیی ئیمان و ئەحکام و ئەخلاقی",
+      "PDFfile": "157.pdf",
+      "catagory_type": "فەرموودە+عەقیدە+ڕەوشت+هەمی",
+      "id": "157",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "69.jpg",
+      "TitleOfPdf": "نڤێژ و دەستنڤێژ وەکی پێغەمبەری ﷺ",
+      "PDFfile": "69.pdf",
+      "catagory_type": "نڤێژ+بۆ زاروکان+هەمی",
+      "id": "69",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "166.PNG",
+      "TitleOfPdf": "١٥ حەدیس",
+      "PDFfile": "166.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "166",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "167.jpg",
+      "TitleOfPdf": "١٠٠ حەدیس بو ژبەرکرنێ",
+      "PDFfile": "167.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "167",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "168.PNG",
+      "TitleOfPdf": "أحب الأعمال إلى الله - خوشترین کار ل دەف خودێ",
+      "PDFfile": "168.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "168",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "169.PNG",
+      "TitleOfPdf": "الاستقامة - بەردەوامی ل سەر پەرستنا خودێ",
+      "PDFfile": "169.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "169",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "89.jpg",
+      "TitleOfPdf": "ڕەحمەتی و لەعنەتی د کیتابێ و سونەتێ دا  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "89.pdf",
+      "catagory_type": "قیامەت+هەمی",
+      "id": "89",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "170.PNG",
+      "TitleOfPdf": "ئەو تشتێن حەرام",
+      "PDFfile": "170.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+هەمی",
+      "id": "170",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "171.jpg",
+      "TitleOfPdf": "باشترين دوعا",
+      "PDFfile": "171.pdf",
+      "catagory_type": "زکر، دوعا+هەمی",
+      "id": "171",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "172.PNG",
+      "TitleOfPdf": "بيدعا حسنة",
+      "PDFfile": "172.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+عەقیدە+هەمی",
+      "id": "172",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "173.PNG",
+      "TitleOfPdf": "پرسیار و بەرسڤێن شەرعی بو ئافرەتا",
+      "PDFfile": "173.pdf",
+      "catagory_type": "خێزان و ئافرەت+فقهــ+هەمی",
+      "id": "173",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "174.PNG",
+      "TitleOfPdf": "پەرتووكا باوەرییا دروست",
+      "PDFfile": "174.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "174",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "175.jpg",
+      "TitleOfPdf": "پەیاما ڕەمـەزانـێ - ملا حسین کواشی",
+      "PDFfile": "175.pdf",
+      "catagory_type": "ڕەمەزان+فقهــ+هەمی",
+      "id": "175",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "281.jpg",
+      "TitleOfPdf": "ژیاننامەیا پێغەمبەری صلى الله علیه وسلم",
+      "PDFfile": "281.pdf",
+      "catagory_type": "بۆ زاروکان+ژیاننامە، سیرەت+هەمی",
+      "id": "281",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "282.jpg",
+      "TitleOfPdf": "کچا من یا خوشتڤی",
+      "PDFfile": "282.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+خێزان و ئافرەت+هەمی",
+      "id": "282",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "178.PNG",
+      "TitleOfPdf": "چەوا زاروکێن خۆ پەروەردە بکەین",
+      "PDFfile": "178.pdf",
+      "catagory_type": "بۆ زاروکان+خێزان و ئافرەت+هەمی",
+      "id": "178",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "158.jpg",
+      "TitleOfPdf": "دەولەمەندكرنا خودان باوەرى",
+      "PDFfile": "158.pdf",
+      "catagory_type": "ڕەمەزان+فقهــ+هەمی",
+      "id": "158",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "203.PNG",
+      "TitleOfPdf": "زانستێن قورئانێ علوم القرآن",
+      "PDFfile": "203.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "203",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "182.PNG",
+      "TitleOfPdf": "دا ژيانا هەوە خوشتر بت",
+      "PDFfile": "182.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "182",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "14.jpg",
+      "TitleOfPdf": "کورتییا چەق و تایێن باوەرییێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "14.pdf",
+      "catagory_type": "عەقیدە+ڕەوشت+هەمی",
+      "id": "14",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "184.PNG",
+      "TitleOfPdf": "تە دڤێت دوعایێن تە قەبیل بن ڤان کارا بکە 11 خال",
+      "PDFfile": "184.pdf",
+      "catagory_type": "زکر، دوعا+جوراوجور+هەمی",
+      "id": "184",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "227.jpg",
+      "TitleOfPdf": "حوکمێ چونا نڤینا ژنێ ژ لایێ پشتێڤە",
+      "PDFfile": "227.pdf",
+      "catagory_type": "خێزان و ئافرەت+جوراوجور+هەمی",
+      "id": "227",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "112.jpg",
+      "TitleOfPdf": "ڤەوژارتنا دلان ژ دەغەلێ خڕابی و گۆنەهان  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "112.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "112",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "120.jpg",
+      "TitleOfPdf": "ژنکا موسلمان و سەرەدەرییا پێغەمبەرێ خودێ ﷺ لگەل وێ ملا جلیل صادق باخورنیفی",
+      "PDFfile": "120.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "120",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "185.PNG",
+      "TitleOfPdf": "دێ‌ چەوا تەیەممومێ‌ گرێ‌",
+      "PDFfile": "185.pdf",
+      "catagory_type": "فقهــ+نڤێژ+هەمی",
+      "id": "185",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "186.PNG",
+      "TitleOfPdf": "دیرۆك و زانستێن قورئانێ",
+      "PDFfile": "186.pdf",
+      "catagory_type": "دگەل قورئانێ+جوراوجور+هەمی",
+      "id": "186",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "187.jpg",
+      "TitleOfPdf": "ژ بنچینێن باوەرییا خودانێن سوننەتێ و جەماعەتێ",
+      "PDFfile": "187.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "187",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "188.PNG",
+      "TitleOfPdf": "تەقوا خودێ",
+      "PDFfile": "188.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "188",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "131.jpg",
+      "TitleOfPdf": "ئازادکرنا ئافرەتا روژئاڤایی",
+      "PDFfile": "131.pdf",
+      "catagory_type": "خێزان و ئافرەت+بەرسڤا گومانا+هەمی",
+      "id": "131",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "190.PNG",
+      "TitleOfPdf": "كرنا عومرێ ب وينه",
+      "PDFfile": "190.pdf",
+      "catagory_type": "حەج و عومرە+فقهــ+هەمی",
+      "id": "190",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "191.PNG",
+      "TitleOfPdf": "كورتيا عەقيدا سەلەفێن صالح",
+      "PDFfile": "191.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "191",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "118.jpg",
+      "TitleOfPdf": "پێخەمەت مالەکا بێ گرفتاری   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "118.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "118",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "181.PNG",
+      "TitleOfPdf": "خەلەتیێن دباوەرییێدا",
+      "PDFfile": "181.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "181",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "193.jpg",
+      "TitleOfPdf": "مسح كرنا هەردوو خوفكا",
+      "PDFfile": "193.pdf",
+      "catagory_type": "فقهــ+نڤێژ+هەمی",
+      "id": "193",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "195.jpg",
+      "TitleOfPdf": "ھزركرن د ئايەتێن قورئانێ دا",
+      "PDFfile": "195.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "195",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "198.jpg",
+      "TitleOfPdf": "وەرگێران و شروڤەکرنا (الأصول الستة) شەش بنگەھـ",
+      "PDFfile": "198.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "198",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "200.PNG",
+      "TitleOfPdf": "تورەیێن ژنئینانێ د سوننەتا پاقژدا",
+      "PDFfile": "200.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "200",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "201.PNG",
+      "TitleOfPdf": "ژيانناما پێغەمبەری ﷺ بۆ زاڕۆكان",
+      "PDFfile": "201.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+بۆ زاروکان+هەمی",
+      "id": "201",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "206.PNG",
+      "TitleOfPdf": "کورتیەکا جوان بو رویدانێن ژیانناما سەروەرێ پێغەمبەران",
+      "PDFfile": "206.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+هەمی",
+      "id": "206",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "192.jpg",
+      "TitleOfPdf": "چاوانیا کرنا نڤێژا پێغەمبەری ﷺ - كيفية صلاة النبي -ابن باز",
+      "PDFfile": "192.pdf",
+      "catagory_type": "نڤێژ+فقهــ+هەمی",
+      "id": "192",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "293.jpg",
+      "TitleOfPdf": "گوهداریکرنا پێغەمبەری ﷺ - ملا جليل باخورنيفى ",
+      "PDFfile": "293.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "293",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "208.jpg",
+      "TitleOfPdf": "پاراستنا ئاقلێن بچیک",
+      "PDFfile": "208.pdf",
+      "catagory_type": "بۆ زاروکان+هەمی",
+      "id": "208",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "294.png",
+      "TitleOfPdf": "میکانزما ژبەرکرنا قورئانێ",
+      "PDFfile": "294.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "294",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "124.jpg",
+      "TitleOfPdf": "قورئان و سوننەت و زانینا نوی  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "124.pdf",
+      "catagory_type": "جوراوجور+دگەل قورئانێ+هەمی",
+      "id": "124",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "211.jpg",
+      "TitleOfPdf": "فتنا تەکفیرێ",
+      "PDFfile": "211.pdf",
+      "catagory_type": "بەرسڤا گومانا+جوراوجور+عەقیدە+هەمی",
+      "id": "211",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "212.PNG",
+      "TitleOfPdf": "نەساخ چەوا دێ خو پاقژکەت و نڤێژێ کەت",
+      "PDFfile": "212.pdf",
+      "catagory_type": "+فقهــ+نڤێژ+هەمی",
+      "id": "212",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "214.jpg",
+      "TitleOfPdf": "پاراستنا چاڤا ژ بەرێخوودانا حەرام د ناڤبەرا زانستی و ئایینیدا",
+      "PDFfile": "214.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+جوراوجور+ڕەوشت+هەمی",
+      "id": "214",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "215.jpg",
+      "TitleOfPdf": "چاوانيا گازيكرنا مولحدا بو خودایێ بلند ل ژێر روناهیا قورئان و سوننەتێ",
+      "PDFfile": "215.pdf",
+      "catagory_type": "بەرسڤا گومانا+هەمی",
+      "id": "215",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "216.jpg",
+      "TitleOfPdf": "ئەرکێن زانینا وان فەر لسەر هەر موسلمانەکی و موسلمانەکێ",
+      "PDFfile": "216.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "216",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "219.jpg",
+      "TitleOfPdf": "غەیبەت دەردێ ئوممەتێ",
+      "PDFfile": "219.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "219",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "221.jpg",
+      "TitleOfPdf": "توبەکرن دەرمانێ هەمی دەردا",
+      "PDFfile": "221.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+جوراوجور+هەمی",
+      "id": "221",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "223.jpg",
+      "TitleOfPdf": "١٠٠ رێک بو پشتەڤانیکرنا پێغەمبەری ﷺ",
+      "PDFfile": "223.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "223",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "230.jpg",
+      "TitleOfPdf": "دگەل قورئانێ",
+      "PDFfile": "230.pdf",
+      "catagory_type": "هەمی+دگەل قورئانێ",
+      "id": "230",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "231.jpg",
+      "TitleOfPdf": "هەدارا حەژێکەرا",
+      "PDFfile": "231.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "231",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "232.jpg",
+      "TitleOfPdf": "مفایێن پاراستنا ئەزمانی",
+      "PDFfile": "232.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "232",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "233.jpg",
+      "TitleOfPdf": "باوەرنامە ژ وەحییا ئبلیسی",
+      "PDFfile": "233.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "233",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "234.jpg",
+      "TitleOfPdf": "قەدەر",
+      "PDFfile": "234.pdf",
+      "catagory_type": "هەمی+جوراوجور+عەقیدە",
+      "id": "234",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "235.jpg",
+      "TitleOfPdf": "شروڤەکرنا پەرتۆکا کشف الشبهات",
+      "PDFfile": "235.pdf",
+      "catagory_type": "هەمی+عەقیدە",
+      "id": "235",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "236.jpg",
+      "TitleOfPdf": "خوشیا خواندنێ",
+      "PDFfile": "236.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "236",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "238.jpg",
+      "TitleOfPdf": "٧٠ فەرموودە دەربارەی روژیێ",
+      "PDFfile": "238.pdf",
+      "catagory_type": "هەمی+ڕەمەزان+فەرموودە",
+      "id": "238",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "239.jpg",
+      "TitleOfPdf": "٦٠ پرسيار و بەرسڤ ل دور بابەتێن ژنێ",
+      "PDFfile": "239.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+فقهــ",
+      "id": "239",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "240.jpg",
+      "TitleOfPdf": "خوارن و ڤەخارن ل ژێر روناهيا فەرمودێن پێغەمبەرى صلى الله عليە وسلم",
+      "PDFfile": "240.pdf",
+      "catagory_type": "هەمی+فەرموودە+جوراوجور",
+      "id": "240",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "278.jpg",
+      "TitleOfPdf": "ئیسلامێ ئەز فێرکرم",
+      "PDFfile": "278.pdf",
+      "catagory_type": "بۆ زاروکان+هەمی",
+      "id": "278",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "242.jpg",
+      "TitleOfPdf": "ڕێكا راست چاوايه‌ و كيشكه‌ د عبداللطيف احمد",
+      "PDFfile": "242.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "242",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "243.jpg",
+      "TitleOfPdf": "چار رێسایێن شێخ محمدێ کورێ عبدالوهاب، رحمە الله",
+      "PDFfile": "243.pdf",
+      "catagory_type": "هەمی+عەقیدە",
+      "id": "243",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "245.jpg",
+      "TitleOfPdf": "گولزارەک ژ گوتنێن زانایان ژ پەرتۆکا سیر أعلام النبلاء",
+      "PDFfile": "245.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "245",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "246.jpg",
+      "TitleOfPdf": "تلقين اصول العقيدة للعامة",
+      "PDFfile": "246.pdf",
+      "catagory_type": "هەمی+عەقیدە",
+      "id": "246",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "262.jpg",
+      "TitleOfPdf": "رەوشتێن ئیسلامی بو زاروكان",
+      "PDFfile": "262.pdf",
+      "catagory_type": "هەمی+عەقیدە+بۆ زاروکان+زکر، دوعا",
+      "id": "262",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "247.jpg",
+      "TitleOfPdf": "بوچى هەڤژينى ١",
+      "PDFfile": "247.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "247",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "248.jpg",
+      "TitleOfPdf": "رێنيشاندەرێ هەلبژارتن و خوازتنێ ٢",
+      "PDFfile": "248.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "248",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "249.jpg",
+      "TitleOfPdf": "حوكمێ جوتبوون و ئەڤينيێ ٣",
+      "PDFfile": "249.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "249",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "250.jpg",
+      "TitleOfPdf": "گرێبەست و مەهرڤەبرين ٤",
+      "PDFfile": "250.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "250",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "251.jpg",
+      "TitleOfPdf": "پەياما برازاڤاى (نهێنينێن چوونا نڤينێ) ٥",
+      "PDFfile": "251.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "251",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "252.jpg",
+      "TitleOfPdf": "بەردان (تەلاق) ئەحكام و دياردە و چارەسەرى ٦",
+      "PDFfile": "252.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "252",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "253.jpg",
+      "TitleOfPdf": "مافێ ژنێ و ئەرك و مافێن هەڤژينان ٧",
+      "PDFfile": "253.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "253",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "254.jpg",
+      "TitleOfPdf": "بەرهەمى بو ڤەگوهاستنەكا ب سانەهى ٨",
+      "PDFfile": "254.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "254",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "255.jpg",
+      "TitleOfPdf": "زمانێن حەژێكرنێ ٩",
+      "PDFfile": "255.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "255",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "256.jpg",
+      "TitleOfPdf": "فرەژنى (ئەحكام و مێژوو و دانوستاندن) ١٠",
+      "PDFfile": "256.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "256",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "142.jpg",
+      "TitleOfPdf": "فقهێ شافعى",
+      "PDFfile": "142.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "142",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "279.jpg",
+      "TitleOfPdf": "جێندەر، فێمنیزم و هەڤرەگەزبازی",
+      "PDFfile": "279.pdf",
+      "catagory_type": "جوراوجور+بەرسڤا گومانا+خێزان و ئافرەت+هەمی",
+      "id": "279",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "258.jpg",
+      "TitleOfPdf": "عەقیدا هەردوو ئیمامێن رازی",
+      "PDFfile": "258.pdf",
+      "catagory_type": "هەمی+عەقیدە",
+      "id": "258",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "259.jpg",
+      "TitleOfPdf": "كنز المسلم في فضل الدعوة كرمانجي",
+      "PDFfile": "259.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "259",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "260.jpg",
+      "TitleOfPdf": "پرسیار و بەرسڤ بو زاڕوکان (٣)",
+      "PDFfile": "260.pdf",
+      "catagory_type": "هەمی+عەقیدە+بۆ زاروکان",
+      "id": "260",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "261.jpg",
+      "TitleOfPdf": "العقيدة الواسطية كوردی",
+      "PDFfile": "261.pdf",
+      "catagory_type": "هەمی",
+      "id": "261",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "122.jpg",
+      "TitleOfPdf": "کچا ب نیقاب",
+      "PDFfile": "122.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "122",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "263.jpg",
+      "TitleOfPdf": "ڕێبازا سەلەفێن چاک و پێتڤییا ئوممەتێ بو وێ",
+      "PDFfile": "263.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "263",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "264.jpg",
+      "TitleOfPdf": "بیدعە",
+      "PDFfile": "264.pdf",
+      "catagory_type": "هەمی+عەقیدە+جوراوجور",
+      "id": "264",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "265.jpg",
+      "TitleOfPdf": "فتنەیا لبەرخۆکرنا جلکی",
+      "PDFfile": "265.pdf",
+      "catagory_type": "هەمی+خێزان و ئافرەت+جوراوجور",
+      "id": "265",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "266.jpg",
+      "TitleOfPdf": "چوار ستوین بو بازرگانێ موسلمان",
+      "PDFfile": "266.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "266",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "267.jpg",
+      "TitleOfPdf": "چه‌ند فه‌رموودێن پێغه‌مبه‌رى سلاڤ لێبن",
+      "PDFfile": "267.pdf",
+      "catagory_type": "هەمی+فەرموودە",
+      "id": "267",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "269.jpg",
+      "TitleOfPdf": "(٣٢) مفا دەربارەیی هەیڤا شەعبانێ",
+      "PDFfile": "269.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "269",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "270.jpg",
+      "TitleOfPdf": "گولەک ژ باخچێ چاک و زانایێن ئوممەتێ مەلا هەژار ڕێکانی",
+      "PDFfile": "270.pdf",
+      "catagory_type": "هەمی+جوراوجور",
+      "id": "270",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "222.jpg",
+      "TitleOfPdf": "سەرەدەریکرنا خوشتڤیێ دلان ﷺ دگەل هەڤژین و و زاروک و کەسوکارێن وی",
+      "PDFfile": "222.pdf",
+      "catagory_type": "ڕەوشت+فەرموودە+هەمی",
+      "id": "222",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "224.jpg",
+      "TitleOfPdf": "٣٥٠ پرسیار ل سەر ژیانا پێغەمبەرێ سەردار ﷺ",
+      "PDFfile": "224.pdf",
+      "catagory_type": "ڕەوشت+فەرموودە+جوراوجور+هەمی",
+      "id": "224",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "225.jpg",
+      "TitleOfPdf": "چەوا پێغەمبەرى سەرەدەرى كريە دگەل زاروکان، گەنجان، ژنان، هەڤالان، دانعەمران",
+      "PDFfile": "225.pdf",
+      "catagory_type": "ڕەوشت+فەرموودە+جوراوجور+هەمی",
+      "id": "225",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "226.jpg",
+      "TitleOfPdf": "زڤرینەڤە بو بەهەشتێ",
+      "PDFfile": "226.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "226",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "3.jpg",
+      "TitleOfPdf": "باوەرییا تەوحیدێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "3.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "3",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "4.jpg",
+      "TitleOfPdf": "بیروباوەرێن هەر موسلمانەکی",
+      "PDFfile": "4.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "4",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "5.jpg",
+      "TitleOfPdf": "تەوحیدنامە  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "5.pdf",
+      "catagory_type": "عەقیدە+فەرموودە+هەمی",
+      "id": "5",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "6.jpg",
+      "TitleOfPdf": "خودایێ خو بنیاسە",
+      "PDFfile": "6.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "6",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "7.jpg",
+      "TitleOfPdf": "دينێ خو بنياسه",
+      "PDFfile": "7.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "7",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "63.jpg",
+      "TitleOfPdf": "پێغەمبەرێ خو بنیاسە",
+      "PDFfile": "63.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+عەقیدە+هەمی",
+      "id": "63",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "180.PNG",
+      "TitleOfPdf": "خو ژڤان خێرا بێ‌ بەهر نەكە",
+      "PDFfile": "180.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+فەرموودە+هەمی",
+      "id": "180",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "295.png",
+      "TitleOfPdf": "هەڤڕەگەزبازی (تاوان و سزا)",
+      "PDFfile": "295.pdf",
+      "catagory_type": "جوراوجور+گونەهـ ، بیدعە+خێزان و ئافرەت+هەمی",
+      "id": "295",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "274.jpg",
+      "TitleOfPdf": "نەھیێن شەرعی بۆ ئافرەتان",
+      "PDFfile": "274.pdf",
+      "catagory_type": "خێزان و ئافرەت+گونەهـ ، بیدعە+هەمی",
+      "id": "274",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "277.jpg",
+      "TitleOfPdf": "نەھییێن شەرعی بۆ زەلامان",
+      "PDFfile": "277.pdf",
+      "catagory_type": "جوراوجور+گونەهـ ، بیدعە+هەمی",
+      "id": "277",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "8.jpg",
+      "TitleOfPdf": "وەرگێرانا (الاصول الثلاثة) باوەر صفوەت بەرواری",
+      "PDFfile": "8.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "8",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "9.jpg",
+      "TitleOfPdf": "شروڤەکرنا عەقیدا طەحاوی  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "9.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "9",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "10.jpg",
+      "TitleOfPdf": "شروڤەکرنا پەرتۆکا(الأصول الثلاثة) ملا جلیل صادق باخورنیفی",
+      "PDFfile": "10.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "10",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "13.jpg",
+      "TitleOfPdf": "ژ بنیاتێن بیروباوەرێن ئەهلێ سونەتێ و جەماعەتێ شیخ صالح فوزان",
+      "PDFfile": "13.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "13",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "16.jpg",
+      "TitleOfPdf": "بیروباوەرێن زاڕوکێ موسلمان",
+      "PDFfile": "16.pdf",
+      "catagory_type": "بۆ زاروکان+عەقیدە+هەمی",
+      "id": "16",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "18.jpg",
+      "TitleOfPdf": "ئایەتێن قورئانێ یین بووینە ئەگەر ل سەر وەلییێن خودێ",
+      "PDFfile": "18.pdf",
+      "catagory_type": "دگەل قورئانێ+ڕەوشت+هەمی",
+      "id": "18",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "20.jpg",
+      "TitleOfPdf": "دەربارەیی کچ و ژنان (چەندین فەرموودێن پێغەمبەری ﷺ و گوتنێن صەحابان و زانایان)",
+      "PDFfile": "20.pdf",
+      "catagory_type": "فەرموودە+خێزان و ئافرەت+هەمی",
+      "id": "20",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "21.jpg",
+      "TitleOfPdf": "شروڤەكرنا چل حەدیسێن ئیمامێ نەوەوى  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "21.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "21",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "22.jpg",
+      "TitleOfPdf": "شیرەتێن پێغەمبەری ﷺ بو صەحابیێ وی ئەبوو ذەڕڕی   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "22.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+جوراوجور+هەمی",
+      "id": "22",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "23.jpg",
+      "TitleOfPdf": "چاککرنا جڤاکی د (١٠٠) حەدیساندا  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "23.pdf",
+      "catagory_type": "فەرموودە+ڕەوشت+هەمی",
+      "id": "23",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "24.PNG",
+      "TitleOfPdf": "چلینەیا کورت و دگەلدا شروڤەکرنا چلینەیێ",
+      "PDFfile": "24.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "24",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "30.jpg",
+      "TitleOfPdf": "شروڤەکرنا الدرر البهیة في مسائل الفقهیة  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "30.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "30",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "25.jpg",
+      "TitleOfPdf": "چلینەیا قورئانێ(چل فەرموودە ل دۆر قورئانا پیروز)",
+      "PDFfile": "25.pdf",
+      "catagory_type": "فەرموودە+دگەل قورئانێ+هەمی",
+      "id": "25",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "26.jpg",
+      "TitleOfPdf": "گازی و گازیکەر د چل حەدیسێن پێغەمبەری دا ﷺ   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "26.pdf",
+      "catagory_type": "فەرموودە+هەمی",
+      "id": "26",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "27.jpg",
+      "TitleOfPdf": "بجهـئینانا سوننەتا پێغەمبەری ﷺ دگەل کارێن ڕوژانە",
+      "PDFfile": "27.pdf",
+      "catagory_type": "فقهــ+جوراوجور+هەمی",
+      "id": "27",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "37.jpg",
+      "TitleOfPdf": "فەرهەنگا گۆتن و کریارێت نە دروست  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "37.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+عەقیدە+هەمی",
+      "id": "37",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "28.jpg",
+      "TitleOfPdf": "حوکمێ سترانا و موسیقێ ل دیڤ قورئان و سوننەتێ و گوتنێت صەحابی و تابعی و زانایێت ڤێ ئوممەتێ ملا جلیل صادق باخورنیفی",
+      "PDFfile": "28.pdf",
+      "catagory_type": "فقهــ+گونەهـ ، بیدعە+جوراوجور+هەمی",
+      "id": "28",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "29.jpg",
+      "TitleOfPdf": "حەج و عومرا دروست ل دویڤ قورئان و سوننەتێ ملا جلیل صادق باخورنیفی",
+      "PDFfile": "29.pdf",
+      "catagory_type": "فقهــ+حەج و عومرە+هەمی",
+      "id": "29",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "33.jpg",
+      "TitleOfPdf": "مەسەلە ل دۆر ڕۆژا ئەینیێ  تەحسین ئیبڕاهیم دوسکی ٤٢",
+      "PDFfile": "33.pdf",
+      "catagory_type": "فقهــ+هەمی",
+      "id": "33",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "34.jpg",
+      "TitleOfPdf": "ڕیبا و جۆرێن وێ د قورئان و سوننەتێ دا",
+      "PDFfile": "34.pdf",
+      "catagory_type": "فقهــ+گونەهـ ، بیدعە+هەمی",
+      "id": "34",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "36.PNG",
+      "TitleOfPdf": "ئاهەنگگێرانا مەولیدێ",
+      "PDFfile": "36.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+هەمی",
+      "id": "36",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "38.PNG",
+      "TitleOfPdf": "مادێن بێهوشکەر و زیانێن وێ",
+      "PDFfile": "38.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+هەمی",
+      "id": "38",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "39.jpg",
+      "TitleOfPdf": "نەکامی(غەیبەت)",
+      "PDFfile": "39.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+هەمی",
+      "id": "39",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "40.jpg",
+      "TitleOfPdf": "کافرکرنا خەلکی دناڤبەرا دوهی و ئەڤرۆ دا تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "40.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+عەقیدە+هەمی",
+      "id": "40",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "41.jpg",
+      "TitleOfPdf": "ئبن تەیمیە و داعش  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "41.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "41",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "42.jpg",
+      "TitleOfPdf": "ئیخوان د تەڕازیێ دا تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "42.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "42",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "43.jpg",
+      "TitleOfPdf": "تایبەتمەندی و سالۆخەتێن ئیسلامێ تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "43.pdf",
+      "catagory_type": "عەقیدە+جوراوجور+هەمی",
+      "id": "43",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "207.jpg",
+      "TitleOfPdf": "کرنا حەجێ و عومرێ ل دویڤ قورئانێ و سوننەتێ",
+      "PDFfile": "207.pdf",
+      "catagory_type": "حەج و عومرە+هەمی",
+      "id": "207",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "121.jpg",
+      "TitleOfPdf": "ژنکا موسلمان و ڕولی وێ د بانگخوازیێ دە",
+      "PDFfile": "121.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "121",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "44.jpg",
+      "TitleOfPdf": "حەتا تو ببیە مرۆڤەکێ دلشاد تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "44.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "44",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "45.png",
+      "TitleOfPdf": "خوشتڤییێن خودێ ئەو کەسێن خودێ حەز ژێ دکەت   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "45.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "45",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "46.jpg",
+      "TitleOfPdf": "دا تێگەهشتنا مە باشتربیت  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "46.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "46",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "47.jpg",
+      "TitleOfPdf": "دەهـ لێکدانی دەهـ",
+      "PDFfile": "47.pdf",
+      "catagory_type": "جوراوجور+حەج و عومرە+ڕەوشت+هەمی",
+      "id": "47",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "48.jpg",
+      "TitleOfPdf": "سەعیدێ نورسی و کتێبا وی (باوەرنامەیا من ژ هەردو مەدرەسەیێن بەلایێ) تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "48.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "48",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "49.png",
+      "TitleOfPdf": "شروڤەکرنا کوردی بۆ مەتنا ئیساغوجی تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "49.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "49",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "50.jpg",
+      "TitleOfPdf": "شەڕێ بەردەوام داستانا هەڤڕکییا مە و شەیطانی  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "50.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+هەمی",
+      "id": "50",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "53.jpg",
+      "TitleOfPdf": "ڕێکێن ڕزگاربوونا ژ فتنێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "53.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+هەمی",
+      "id": "53",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "54.jpg",
+      "TitleOfPdf": "ژ فایدە ومفایێن کتێبا الفوائد  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "54.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "54",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "55.png",
+      "TitleOfPdf": "ڤەهینوکا روض النعیم  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "55.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "55",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "56.jpg",
+      "TitleOfPdf": "ئیمام محمد کورێ عبدالوهاب(و چەند نڤیسینەکێن وی)  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "56.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "56",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "57.jpg",
+      "TitleOfPdf": "ئەو ئافرەتێن دەورووبەرێن پێغەمبەری ﷺ",
+      "PDFfile": "57.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "57",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "58.jpg",
+      "TitleOfPdf": "دگەل صەحابیێن پێغەمبەری ﷺ تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "58.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "58",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "60.jpg",
+      "TitleOfPdf": "دگەل پێغەمبەرێ خوشتڤی ﷺ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "60.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+سەرهاتی، چیڕوک+هەمی",
+      "id": "60",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "61.jpg",
+      "TitleOfPdf": "قەهرەمانێ كورد صەلاحەددینێ ئەییووبی  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "61.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "61",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "62.jfif",
+      "TitleOfPdf": "پرسیار و بەرسڤ ل سەر ژیانناما پێغەمبەرێ خوشتڤی ﷺ",
+      "PDFfile": "62.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+هەمی",
+      "id": "62",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "273.jpg",
+      "TitleOfPdf": "صبر - تەحلا بەرهەم شرین",
+      "PDFfile": "273.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "273",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "64.jpg",
+      "TitleOfPdf": "پەرتوکا پیروز و مزگینیدان ب هاتنا محمد پێغەمبەری ﷺ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "64.pdf",
+      "catagory_type": "جوراوجور+بەرسڤا گومانا+عەقیدە+هەمی",
+      "id": "64",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "65.jpg",
+      "TitleOfPdf": "چیرۆك ودیرۆك  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "65.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "65",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "68.jpg",
+      "TitleOfPdf": "نڤێژ ستوینا ئیسلامێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "68.pdf",
+      "catagory_type": "نڤێژ+فقهــ+هەمی",
+      "id": "68",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "70.png",
+      "TitleOfPdf": "نڤێژا جەژنێ و ئەحکامین وێ ملا جلیل صادق باخورنیفی",
+      "PDFfile": "70.pdf",
+      "catagory_type": "نڤێژ+فقهــ+هەمی",
+      "id": "70",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "71.jpg",
+      "TitleOfPdf": "ئاگەهدارکرنا پاشییان ژ سالۆخەتێن پێشییان تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "71.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "71",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "72.jpg",
+      "TitleOfPdf": "ئەو کەسێن ڕەحم پێ د ئێتە برن  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "72.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "72",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "272.jpg",
+      "TitleOfPdf": "ڕولێ ژنێ د چاککرنا جڤاکیدا",
+      "PDFfile": "272.pdf",
+      "catagory_type": "خێزان و ئافرەت+جوراوجور+هەمی",
+      "id": "272",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "297.png",
+      "TitleOfPdf": "چاره‌سه‌رییا ده‌روونی د قورئانا پیرۆزدا",
+      "PDFfile": "297.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "297",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "73.jpg",
+      "TitleOfPdf": "ئەگەر تە بڤێت تام بکەیە شرینییا باوەریێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "73.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "73",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "74.jpg",
+      "TitleOfPdf": "ئەگەر تە بڤێت مرۆڤەکێ سەرکەفتی بی  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "74.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "74",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "75.jpg",
+      "TitleOfPdf": "خلاصة تعظیم العلم للعصیمي",
+      "PDFfile": "75.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "75",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "77.jpg",
+      "TitleOfPdf": "شەش بناغە د دەمێ بەرتەنگیێ دا",
+      "PDFfile": "77.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "77",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "80.png",
+      "TitleOfPdf": "ژ سالۆخەتێن خودا پەرێسان  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "80.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "80",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "81.jpg",
+      "TitleOfPdf": "ژین و باوەری پشکا ئێکێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "81.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "81",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "82.jpg",
+      "TitleOfPdf": "ژین و باوەری پشکا دووێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "82.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "82",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "228.jpg",
+      "TitleOfPdf": "١٠٠ فەرموودە ل دور ڕوژیێ و هەیڤا ڕەمەزانێ",
+      "PDFfile": "228.pdf",
+      "catagory_type": "هەمی+فەرموودە+ڕەمەزان",
+      "id": "228",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "229.jpg",
+      "TitleOfPdf": "بابەت دەربارەی هەیڤا ڕەمەزانێ",
+      "PDFfile": "229.pdf",
+      "catagory_type": "هەمی+ڕەمەزان",
+      "id": "229",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "83.jfif",
+      "TitleOfPdf": "کورتییا ئاخڤتنێ د ئەحکامێن سڵاڤێ دا",
+      "PDFfile": "83.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "83",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "160.jpg",
+      "TitleOfPdf": "هەڤژينێ من ژ ئەجنايە",
+      "PDFfile": "160.pdf",
+      "catagory_type": "جوراوجور+سەرهاتی، چیڕوک+هەمی",
+      "id": "160",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "280.jpg",
+      "TitleOfPdf": "خويشكا من ژ ئەجنايە",
+      "PDFfile": "280.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "280",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "84.jpg",
+      "TitleOfPdf": "کوڕێ من ئەڤەیە دینێ تە  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "84.pdf",
+      "catagory_type": "ڕەوشت+عەقیدە+هەمی",
+      "id": "84",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "176.PNG",
+      "TitleOfPdf": "توحيد قورتالبوونه",
+      "PDFfile": "176.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "176",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "86.jpg",
+      "TitleOfPdf": "جەهنەم وارێ پەشیمانان  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "86.pdf",
+      "catagory_type": "قیامەت+هەمی",
+      "id": "86",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "87.jpg",
+      "TitleOfPdf": "مرن و ژینا بەرزەخێ تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "87.pdf",
+      "catagory_type": "قیامەت+ڕەوشت+هەمی",
+      "id": "87",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "88.jpg",
+      "TitleOfPdf": "نیشانێن ڕوژا قییامەتێ",
+      "PDFfile": "88.pdf",
+      "catagory_type": "قیامەت+هەمی",
+      "id": "88",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "91.jpg",
+      "TitleOfPdf": "ڕوژیگرتنا هەیڤا ڕەمەزانێ ل دویڤ سوننەتا دروست و قورئانێ ملا جلیل صادق باخورنیفی",
+      "PDFfile": "91.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "91",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "92.jpg",
+      "TitleOfPdf": "ڕۆژی و پەیاما ڕەمەزانێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "92.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "92",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "94.jpg",
+      "TitleOfPdf": "گۆتارێن ڕەمەزانێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "94.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "94",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "95.jpg",
+      "TitleOfPdf": "گەشتەک بوو نک خودێ  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "95.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+سەرهاتی، چیڕوک+هەمی",
+      "id": "95",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "96.jpg",
+      "TitleOfPdf": "باشترین سەرهــاتــــی   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "96.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "96",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "97.jpg",
+      "TitleOfPdf": "بێدەرا خەمـــان   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "97.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "97",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "194.jpg",
+      "TitleOfPdf": "ميراتێ ژنێ و دوزا يەكسانيێ",
+      "PDFfile": "194.pdf",
+      "catagory_type": "بەرسڤا گومانا+خێزان و ئافرەت+هەمی",
+      "id": "194",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "98.jpg",
+      "TitleOfPdf": "دويماهيیا زورداران  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "98.pdf",
+      "catagory_type": "سەرهاتی، چیڕوک+هەمی",
+      "id": "98",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "271.jpg",
+      "TitleOfPdf": "٢٢ بیرئینان دەربارەی ئەردهەژ و ئەهکامێن وێ",
+      "PDFfile": "271.pdf",
+      "catagory_type": "قیامەت+جوراوجور+هەمی",
+      "id": "271",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "19.jpg",
+      "TitleOfPdf": "دێ چاوا دەست ب ژیانا خوکەم دگەل قورئانێ",
+      "PDFfile": "19.pdf",
+      "catagory_type": "دگەل قورئانێ+ڕەوشت+هەمی",
+      "id": "19",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "105.jpg",
+      "TitleOfPdf": "باشترين كينه؟",
+      "PDFfile": "105.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "105",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "106.jpg",
+      "TitleOfPdf": "خۆڕاگرییا خەلکێ خودان باوەر ل دەمێ تاقیکرنێ",
+      "PDFfile": "106.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "106",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "296.png",
+      "TitleOfPdf": "تەوبە یا بەری خۆ ژێدبەت",
+      "PDFfile": "296.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+جوراوجور+هەمی",
+      "id": "296",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "177.jpg",
+      "TitleOfPdf": "جگاره كێشان",
+      "PDFfile": "177.pdf",
+      "catagory_type": "گونەهـ ، بیدعە+فقهــ+جوراوجور+هەمی",
+      "id": "177",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "291.jpg",
+      "TitleOfPdf": "٢٠ بنەما دەربارەی سەبرا ل سەر نەخوشیێن خەلکی",
+      "PDFfile": "291.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "291",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "15.jpg",
+      "TitleOfPdf": "بیروباوەر بۆ زارۆکان(العقیدة للأطفال)",
+      "PDFfile": "15.pdf",
+      "catagory_type": "بۆ زاروکان+عەقیدە+هەمی",
+      "id": "15",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "108.jpg",
+      "TitleOfPdf": "زڤڕین بەر ب خودێ ڤە  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "108.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "108",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "109.jpg",
+      "TitleOfPdf": "واقعێ ئیسلامێ چاوا چارەسەر بکین؟   تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "109.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "109",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "110.jpg",
+      "TitleOfPdf": "چوون بەر ب خودێ ڤە  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "110.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "110",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "113.jpg",
+      "TitleOfPdf": "جیهانا خەونان  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "113.pdf",
+      "catagory_type": "جوراوجور+هەمی",
+      "id": "113",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "286.jpg",
+      "TitleOfPdf": "١٠٠ فكرة و فكرة - سه‌د هزر و هزره‌ك",
+      "PDFfile": "286.pdf",
+      "catagory_type": "جوراوجور+ڕەوشت+هەمی",
+      "id": "286",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "12.jfif",
+      "TitleOfPdf": "ڕامانا پەيڤا طاغووت",
+      "PDFfile": "12.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "12",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "114.jpg",
+      "TitleOfPdf": "حیجاب دگەل ژیانێ",
+      "PDFfile": "114.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "114",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "115.jfif",
+      "TitleOfPdf": "دێ شەڤا هەڤژینیێ چ کەی؟",
+      "PDFfile": "115.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "115",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "117.jpg",
+      "TitleOfPdf": "دەهـ نامە بو کچامن",
+      "PDFfile": "117.pdf",
+      "catagory_type": "خێزان و ئافرەت+ڕەوشت+هەمی",
+      "id": "117",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "11.jpg",
+      "TitleOfPdf": "شکێنەرێن ئیسلامێ",
+      "PDFfile": "11.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "11",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "125.jpg",
+      "TitleOfPdf": "دعاء من الكتاب و السنة",
+      "PDFfile": "125.pdf",
+      "catagory_type": "زکر، دوعا+هەمی",
+      "id": "125",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "126.jpg",
+      "TitleOfPdf": "أدعية النبي ﷺ",
+      "PDFfile": "126.pdf",
+      "catagory_type": "زکر، دوعا+هەمی",
+      "id": "126",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "196.PNG",
+      "TitleOfPdf": "يا مە دل خوش دكەت",
+      "PDFfile": "196.pdf",
+      "catagory_type": "عەقیدە+هەمی",
+      "id": "196",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "189.PNG",
+      "TitleOfPdf": "عێجز نەبە",
+      "PDFfile": "189.pdf",
+      "catagory_type": "ڕەوشت+هەمی",
+      "id": "189",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "123.jpg",
+      "TitleOfPdf": "گوتارا ب ناڤێ باشییا ژنێ",
+      "PDFfile": "123.pdf",
+      "catagory_type": "خێزان و ئافرەت+هەمی",
+      "id": "123",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "144.jpg",
+      "TitleOfPdf": "ساخلەمیا تە ل رەمەزانێ",
+      "PDFfile": "144.pdf",
+      "catagory_type": "ڕەمەزان+جوراوجور+هەمی",
+      "id": "144",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "217.jpg",
+      "TitleOfPdf": "پەرتوکا (ئەحکامێن روژیێ)",
+      "PDFfile": "217.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "217",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "179.PNG",
+      "TitleOfPdf": "حیجامە",
+      "PDFfile": "179.pdf",
+      "catagory_type": "فقهــ+جوراوجور+هەمی",
+      "id": "179",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "67.jfif",
+      "TitleOfPdf": "گرنگترین ڕویدانێت ژیانناما پێغەمبەری ﷺ",
+      "PDFfile": "67.pdf",
+      "catagory_type": "ژیاننامە، سیرەت+هەمی",
+      "id": "67",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "51.jpg",
+      "TitleOfPdf": "پرسیارێن ژێگرتی د ئەحکامێن خەمل و جل و بەرگاندا",
+      "PDFfile": "51.pdf",
+      "catagory_type": "جوراوجور+فقهــ+هەمی",
+      "id": "51",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "183.PNG",
+      "TitleOfPdf": "دەه روژێن هەیڤا زولحیجێ",
+      "PDFfile": "183.pdf",
+      "catagory_type": "ڕەمەزان+فقهــ+هەمی",
+      "id": "183",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "85.jfif",
+      "TitleOfPdf": "گوتارا ب ناڤێ ڕێکێن سەرکەفتنێ",
+      "PDFfile": "85.pdf",
+      "catagory_type": "ڕەوشت+جوراوجور+هەمی",
+      "id": "85",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "90.jpg",
+      "TitleOfPdf": "چاوا خێرا ڕەمەزانێ بدەستخوڤە بینین",
+      "PDFfile": "90.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "90",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "93.jfif",
+      "TitleOfPdf": "ڕەمەزانێ ئەم فێری چ کرین",
+      "PDFfile": "93.pdf",
+      "catagory_type": "ڕەمەزان+هەمی",
+      "id": "93",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "275.jpg",
+      "TitleOfPdf": "حوکمێ جگارە کێشانێ",
+      "PDFfile": "275.pdf",
+      "catagory_type": "جوراوجور+گونەهـ ، بیدعە+هەمی",
+      "id": "275",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "100.png",
+      "TitleOfPdf": "ته فسيرا سوره تا القصص  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "100.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "100",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "101.png",
+      "TitleOfPdf": "تەفسیرا ب ساناهی بۆ قورئانا پیروز  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "101.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "101",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "102.png",
+      "TitleOfPdf": "تەفسیرا سورەتا الحجرات  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "102.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "102",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "103.png",
+      "TitleOfPdf": "تەفسیرا سورەتا النساء  تەحسین ئیبڕاهیم دوسکی",
+      "PDFfile": "103.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "103",
+      "link": "assets/pdf/"
+    },
+    {
+      "PdfPic": "104.png",
+      "TitleOfPdf": "ڕێبازا ژییانێ ل بەر سیبەرا قورئانێ بەرگێ ئێکێ(جزیێن ئێکێ و دووێ)",
+      "PDFfile": "104.pdf",
+      "catagory_type": "دگەل قورئانێ+هەمی",
+      "id": "104",
+      "link": "assets/pdf/"
+    }
+  ]
+}
