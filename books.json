@@ -2321,30 +2321,8 @@
       "catagory_type": "دگەل قورئانێ+هەمی",
       "id": "104",
       "link": "assets/pdf/"
-    },
-    {
-      "PdfPic": "1076.jpg",
-      "TitleOfPdf": "test 1",
-      "PDFfile": "1076.pdf",
-      "catagory_type": "دگەل قورئانێ+هەمی",
-      "id": "1076",
-      "link": "assets/pdf/"
-    }  ,  {
-      "PdfPic": "1077.jpg",
-      "TitleOfPdf": "test 2",
-      "PDFfile": "1077.pdf",
-      "catagory_type": "دگەل قورئانێ+هەمی",
-      "id": "1077",
-      "link": "assets/pdf/"
-    },
-     {
-      "PdfPic": "1078.jpg",
-      "TitleOfPdf": "test 3",
-      "PDFfile": "1078.pdf",
-      "catagory_type": "دگەل قورئانێ+هەمی",
-      "id": "1078",
-      "link": "assets/pdf/"
     }
+  
   
   ]
 }
